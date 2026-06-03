@@ -1,0 +1,9 @@
+{
+  "algo_type": "dqn",
+  "state_size": 38,
+  "action_size": 4,
+  "episodes": 0,
+  "steps": 0,
+  "best_success": 0.0,
+  "saved_at": "2026-05-31 15:35:56"
+}
